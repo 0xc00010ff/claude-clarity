@@ -26,13 +26,13 @@ A row above the prompt that says what the chat is for and where it is, in two sh
 At the prompt of a terminal session:
 
 ```
-/plugin install clarity --marketplace 0xc00010ff/clarity
+/plugin install clarity --marketplace 0xc00010ff/claude-clarity
 ```
 
 From a shell:
 
 ```
-claude plugin install clarity --marketplace 0xc00010ff/clarity
+claude plugin install clarity --marketplace 0xc00010ff/claude-clarity
 ```
 
-In the desktop app: click + next to the prompt box, then Plugins, then Add marketplace with `0xc00010ff/clarity`, then Add plugin.
+In the desktop app: click + next to the prompt box, then Plugins, then Add marketplace with `0xc00010ff/claude-clarity`, then Add plugin.
