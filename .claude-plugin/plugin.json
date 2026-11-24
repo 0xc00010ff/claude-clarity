@@ -1,0 +1,6 @@
+{
+  "name": "clarity",
+  "version": "0.1.0",
+  "description": "A few skills for better engineering and research: break a problem down from the top, write plainly, and show the work in one page. Plus a summary bar that says what each chat is for.",
+  "types": "./types/index.d.ts"
+}

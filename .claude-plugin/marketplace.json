@@ -1,0 +1,5 @@
+{
+  "name": "clarity",
+  "owner": { "name": "0xc00010ff" },
+  "plugins": [{ "name": "clarity", "source": "./" }]
+}
