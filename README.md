@@ -11,8 +11,9 @@ A Claude plugin with a few skills for better engineering and research, and a sum
 | `/clarity:visual-summary` | Makes a one-page summary of finished work from real screenshots. Needs nothing installed. |
 
 ## Summary bar
+<img width="824" height="161" alt="Screenshot 2026-11-30 at 2 26 06 PM" src="https://github.com/user-attachments/assets/c166fcd4-bdf0-46c6-9e16-c67f5e248622" />  
 
-A row above the prompt that says what the chat is for and where it is, in two short sentences. It updates after each reply. Each chat's summary is saved, so an old chat shows its last summary when you open it again.
+A bar above the prompt that summarizes the current chat's big picture and current step.
 
 | Control | Does |
 |---|---|
