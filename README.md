@@ -8,7 +8,7 @@ A Claude plugin with a few skills for better engineering and research, and a sum
 |---|---|
 | `/clarity:break-it-down` | A short design step before large work: agree on a small tree, then on a design. It does not build. |
 | `/clarity:speak-plainly` | Writes and edits in plain, calm, exact language. |
-| `/clarity:visual-summary` | Makes a one-page summary of finished work from real screenshots. Needs nothing installed. |
+| `/clarity:summarize-visually` | Makes a one-page summary of finished work from real screenshots. Needs nothing installed. |
 
 ## Summary bar
 <img width="824" height="161" alt="Screenshot 2026-11-30 at 2 26 06 PM" src="https://github.com/user-attachments/assets/c166fcd4-bdf0-46c6-9e16-c67f5e248622" />  

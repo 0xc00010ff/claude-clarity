@@ -1,10 +1,10 @@
 ---
-name: visual-summary
+name: summarize-visually
 description: Make a one-page visual summary of a finished piece of work, in real screenshots, to show the team what's new. Use at the end of a feature or a change someone can see, or when the user asks to show what was built. Bug fixes and small changes skip it unless asked.
 argument-hint: "[what to summarize]"
 ---
 
-# Visual summary
+# Summarize visually
 
 Make a visual summary of `$ARGUMENTS`, or of the work this session just finished.
 
