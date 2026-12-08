@@ -4,6 +4,22 @@ A plugin to help Claude say more with less words.
 
 Claude has a way of being verbose and obscure when writing. These are the most minimal skills I've found to help Claude communicate at the level I expect it to. 
 
+## Install
+
+At the prompt of a terminal session:
+
+```
+/plugin install clarity --marketplace 0xc00010ff/claude-clarity
+```
+
+From a shell:
+
+```
+claude plugin install clarity --marketplace 0xc00010ff/claude-clarity
+```
+
+In the desktop app: click + next to the prompt box, then Plugins, then Add marketplace with `0xc00010ff/claude-clarity`, then Add plugin.
+
 ## Skills
 
 | Skill | When | Does |
@@ -25,18 +41,3 @@ A bar above the prompt that summarizes the current chat's big picture and curren
 | – | Hide the bar. |
 | `/summary` | Show or hide the bar. Also `/summary show` and `/summary hide`. |
 
-## Install
-
-At the prompt of a terminal session:
-
-```
-/plugin install clarity --marketplace 0xc00010ff/claude-clarity
-```
-
-From a shell:
-
-```
-claude plugin install clarity --marketplace 0xc00010ff/claude-clarity
-```
-
-In the desktop app: click + next to the prompt box, then Plugins, then Add marketplace with `0xc00010ff/claude-clarity`, then Add plugin.
