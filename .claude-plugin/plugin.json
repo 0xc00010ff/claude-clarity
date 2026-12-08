@@ -1,7 +1,7 @@
 {
   "name": "clarity",
   "version": "0.1.0",
-  "description": "A few skills for better engineering and research: break a problem down from the top, report progress in a few lines, write plainly, and show the work in one page. Plus a summary bar that says what each chat is for.",
+  "description": "Makes Claude write for a reader who has not read what Claude has read. Skills to think through the big picture, speak plainly, report briefly, and summarize visually, plus a summary bar that says what each chat is for.",
   "license": "MIT",
   "types": "./types/index.d.ts"
 }

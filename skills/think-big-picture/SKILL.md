@@ -1,10 +1,10 @@
 ---
-name: break-it-down
+name: think-big-picture
 description: A short design step to run before large planning or creative work. It turns a request into a small tree to read at one look, correct, and agree on, then sketches a few ways to carry it out and refines one. Use before a big feature, plan, document, or design, or when the user asks to break a problem down. It ends when the user says "build it" and it does not build.
 argument-hint: "[the request to break down]"
 ---
 
-# Break it down
+# Think big picture
 
 Break down `$ARGUMENTS`, or the request at hand.
 
