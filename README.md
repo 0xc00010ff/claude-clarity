@@ -4,12 +4,6 @@ A Claude plugin for clear, concise writing.
 
 Claude often confuses the reader with vague references and made-up names. Clarity makes it name the thing, give the number, and say the point first.
 
-| Before | After |
-|---|---|
-| When the three are done, the objective rolls clean. | When the tests, the docs, and the migration are done, we can release. |
-| The sync gate has no fallback. | If the check before an upload fails, the file is lost. |
-| This is a serious performance problem. | The page takes 9 seconds to load. |
-
 ## Skills
 
 | Skill | When | Does |
