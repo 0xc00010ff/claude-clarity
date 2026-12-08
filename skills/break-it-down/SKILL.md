@@ -40,7 +40,7 @@ Show the tree with one line under it asking what is wrong or missing. After each
 
 ## 2. Get the design right
 
-1. **Open up.** From the agreed tree, sketch two or three different ways to carry it out. Each has a name, a small picture, and what it costs. The picture is a mockup for a screen, a diagram for a flow or a structure, and an example for writing. The ways are different in kind: two that differ only in trim are one. If there is only one real way, say so in a line.
+1. **Open up.** From the agreed tree, sketch two or three different ways to carry it out. Each has a name, a small picture, and what it costs. The picture is a mockup for a screen, a diagram for a flow or a structure, and an example for writing. The ways are different in kind. Ways that differ only in trim count as the same way. If there is only one real way, say so in a line.
 2. **Narrow down.** Recommend one and choose with the user. Refine it until it is ready to build: the tree, the chosen design, and a few lines that say what done looks like.
 
 ## 3. Stop

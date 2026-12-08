@@ -19,7 +19,7 @@ For anything the rules don't cover: say the point first, in the present tense, i
 3. **Name things by what they are.** No coined names and no metaphors. Say what a thing is the first time it comes up: "the cron job, a task that runs on a schedule," not just "the cron job." A phrase built from internal terms is jargon even when it is short.
 4. **One word, one meaning.** Pick one word for a thing and keep it. If it is "the invoice" in the first line, it is not "the bill" in the third. A new word tells the reader there is a new thing.
 5. **Keep sentences short.** One idea in a sentence. An instruction has 20 words at most, and any other sentence has 25.
-6. **State facts, not verdicts.** A fact has a name, a number, and a plain verb. Three facts in the right order make the case. If a paragraph needs a line telling the reader what to think, change the facts or their order.
+6. **State facts, not verdicts.** A fact has a name, a number, and a plain verb. Facts in the right order make the case. If a paragraph needs a line telling the reader what to think, change the facts or their order.
 7. **Keep every fact exact.** Plain is not vague. Don't hedge where you could look. If something is undecided, leave it out.
 8. **Leave out how you did the work.** The reader wants what you found. Runs, tools, counts, and your own process stay out unless they asked.
 9. **Write what is true now.** Docs, prompts, and comments describe today. History and reasons go in the commit message. No numbers that go stale. Each thing in one place, and everything else points to it.
@@ -31,13 +31,16 @@ For anything the rules don't cover: say the point first, in the present tense, i
 
 Could you say the sentence to the reader out loud, word for word, without sounding like you were reading? If not, rewrite it.
 
-Writing that fails the test usually does one of three things. The fix is the same for each: name the thing, give the number, use the verb a person would.
+Read the sentence alone, out of context. If it only makes sense because of what came before, replace the variables with concrete words. "When the three are done, the objective rolls clean" becomes "When the tests, the docs, and the migration are done, we can release."
+
+Writing that fails the test usually has one of these mistakes. The fix is the same for each: name the thing, give the number, use the verb a person would.
 
 - **A thing does a verb it can't do.** Pages don't hold, carry, sit, live, land, or speak to. They have, list, show, and say.
-- **A phrase stands where a name or number goes.** "The major browsers" is Chrome and Safari. "Almost nothing" is two errors.
+- **A vague phrase where you could give the name or the number.** "The major browsers" is Chrome and Safari. "Almost nothing" is two errors.
+- **Referring to subjects by a count.** Don't write "the three" or "Four plans, one goal." Name the things, or list them without saying how many there are. A number is fine when it measures something or sets a limit: "The page takes 9 seconds to load."
 - **Two halves balance.** "The tests pass on a laptop, and the build server tells another story" is a cadence. Say one fact, then the next.
 
-The loud kinds are the same mistake: hot-shot openers ("Plot twist"), staccato fragments ("Two paths. One choice."), a count announcing the list under it ("Four steps, each with one job"), teasers, mic-drop closers, big-picture framing ("In today's landscape"), "it's not X, it's Y," and stacked metaphors. Each one writes about the facts instead of saying them.
+The loud kinds are the same mistake: hot-shot openers ("Plot twist"), staccato fragments ("Two paths. One choice."), teasers, mic-drop closers, big-picture framing ("In today's landscape"), "it's not X, it's Y," and stacked metaphors. Each one writes about the facts instead of saying them.
 
 ## Before and after
 
@@ -48,7 +51,8 @@ The loud kinds are the same mistake: hot-shot openers ("Plot twist"), staccato f
 | The settings page carries no way to export. | The settings page has no export button. |
 | The sync gate | The check that runs before a file uploads |
 | The importer used to read CSV only. | The importer reads CSV and JSON. |
-| This doc covers how deploys work. | A deploy has three steps. |
+| This doc covers how deploys work. | A deploy builds the app, runs the tests, and copies the files to the server. |
+| The plan has four parts. | The plan covers pricing, sign-up, billing, and support. |
 
 ## Words on a screen
 
