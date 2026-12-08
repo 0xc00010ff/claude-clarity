@@ -7,6 +7,7 @@ A Claude plugin with a few skills for better engineering and research, and a sum
 | Skill | Does |
 |---|---|
 | `/clarity:break-it-down` | A short design step before large work: agree on a small tree, then on a design. It does not build. |
+| `/clarity:report-briefly` | Reports progress in a few lines: the state first, then what matters most, then the detail. |
 | `/clarity:speak-plainly` | Writes and edits in plain, calm, exact language. |
 | `/clarity:summarize-visually` | Makes a one-page summary of finished work from real screenshots. Needs nothing installed. |
 
