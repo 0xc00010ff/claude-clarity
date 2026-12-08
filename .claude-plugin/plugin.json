@@ -1,7 +1,7 @@
 {
   "name": "clarity",
   "version": "0.1.0",
-  "description": "Makes Claude write for a reader who has not read what Claude has read. Skills to think through the big picture, speak plainly, report briefly, and summarize visually, plus a summary bar that says what each chat is for.",
+  "description": "Makes Claude write clearly and concisely. Skills to think big picture, speak plainly, report briefly, and summarize visually, plus a summary bar.",
   "license": "MIT",
   "types": "./types/index.d.ts"
 }
