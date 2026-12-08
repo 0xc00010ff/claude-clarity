@@ -1,8 +1,8 @@
 # Clarity
 
-A Claude plugin for clear, concise writing.
+A plugin to help Claude say more with less words. 
 
-Claude often confuses the reader with vague references and made-up names. Clarity makes it name the thing, give the number, and say the point first.
+Claude has a way of being verbose and obscure when writing. These are the most minimal skills I've found to help Claude communicate at the level I expect it to. 
 
 ## Skills
 
