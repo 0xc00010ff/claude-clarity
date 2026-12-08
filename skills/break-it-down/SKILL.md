@@ -63,6 +63,7 @@ End with the agreed tree, the chosen design, and what done looks like, in one sh
 | Minto Pyramid Principle | One idea at the top, and each level supports the one above. |
 | BLUF | The conclusion comes first. |
 | ASD-STE100 | Short sentences, common words, one meaning for each word. |
+| ISO 24495-1 | A reader can find what they need, understand it, and use it. |
 | Issue trees | A question is broken into the parts needed to answer it. |
 | Commander's intent | A clear purpose keeps the direction when details change. |
 | Occam's razor | Nothing stays that does not earn its place. |

@@ -17,13 +17,15 @@ For anything the rules don't cover: say the point first, in the present tense, i
 1. **Say the point first.** Lead with the answer, name the parts, then take them in that order. A reader who stops early still has the conclusion. If the summary won't come out straight, the work isn't clear yet.
 2. **Use the everyday word.** "Use," not "utilize." "Slow," not "suboptimal." "The build failed," not "the build experienced a failure."
 3. **Name things by what they are.** No coined names and no metaphors. Say what a thing is the first time it comes up: "the cron job, a task that runs on a schedule," not just "the cron job." A phrase built from internal terms is jargon even when it is short.
-4. **State facts, not verdicts.** A fact has a name, a number, and a plain verb. Three facts in the right order make the case. If a paragraph needs a line telling the reader what to think, change the facts or their order.
-5. **Keep every fact exact.** Plain is not vague. Don't hedge where you could look. If something is undecided, leave it out.
-6. **Leave out how you did the work.** The reader wants what you found. Runs, tools, counts, and your own process stay out unless they asked.
-7. **Write what is true now.** Docs, prompts, and comments describe today. History and reasons go in the commit message. No numbers that go stale. Each thing in one place, and everything else points to it.
-8. **A heading is a label.** A noun phrase that names what's in the section: "Pricing," "Setup and sign-in." Never a slogan, a sentence, or a description of the description ("How everything fits together"). Start a section with its content, not a line about its content.
-9. **No long dashes.** No em dash and no en dash. Use a period, a comma, a colon, or the word "to."
-10. **Stop.** End on the last fact. No recap, no closing line, no offer.
+4. **One word, one meaning.** Pick one word for a thing and keep it. If it is "the invoice" in the first line, it is not "the bill" in the third. A new word tells the reader there is a new thing.
+5. **Keep sentences short.** One idea in a sentence. An instruction has 20 words at most, and any other sentence has 25.
+6. **State facts, not verdicts.** A fact has a name, a number, and a plain verb. Three facts in the right order make the case. If a paragraph needs a line telling the reader what to think, change the facts or their order.
+7. **Keep every fact exact.** Plain is not vague. Don't hedge where you could look. If something is undecided, leave it out.
+8. **Leave out how you did the work.** The reader wants what you found. Runs, tools, counts, and your own process stay out unless they asked.
+9. **Write what is true now.** Docs, prompts, and comments describe today. History and reasons go in the commit message. No numbers that go stale. Each thing in one place, and everything else points to it.
+10. **A heading is a label.** A noun phrase that names what's in the section: "Pricing," "Setup and sign-in." Never a slogan, a sentence, or a description of the description ("How everything fits together"). Start a section with its content, not a line about its content.
+11. **No long dashes.** No em dash and no en dash. Use a period, a comma, a colon, or the word "to."
+12. **Stop.** End on the last fact. No recap, no closing line, no offer.
 
 ## The test
 
@@ -55,3 +57,10 @@ A label is the word the person using it would say: "Open invoices," "Signed in."
 ## Writing for an agent
 
 An agent treats every sentence in a prompt as an instruction, so a passing remark becomes behavior. Write a rule only when something breaks without it. "Reply in five bullets or fewer" is a rule. "Short replies are usually better" is a remark.
+
+## Influences
+
+| From | We take |
+|---|---|
+| ASD-STE100 | Short sentences, common words, one meaning for each word. |
+| ISO 24495-1 | A reader can find what they need, understand it, and use it. |
